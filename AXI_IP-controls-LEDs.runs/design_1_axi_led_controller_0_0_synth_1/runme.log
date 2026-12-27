@@ -1,0 +1,270 @@
+
+*** Running vivado
+    with args -log design_1_axi_led_controller_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_axi_led_controller_0_0.tcl
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sun Dec 20 04:07:10 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+Sourcing tcl script '/home/phamst/.Xilinx/Vivado/Vivado_init.tcl'
+source design_1_axi_led_controller_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/phamst/ip_repo/axi_led_controller_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/phamst/fpga/vivado-2025-2/2025.2/data/ip'.
+Command: synth_design -top design_1_axi_led_controller_0_0 -part xc7z010clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 38133
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2267.883 ; gain = 483.156 ; free physical = 290 ; free virtual = 10376
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_led_controller_0_0' [/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.gen/sources_1/bd/design_1/ip/design_1_axi_led_controller_0_0/synth/design_1_axi_led_controller_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'axi_led_controller' [/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.gen/sources_1/bd/design_1/ipshared/68cd/hdl/axi_led_controller.v:4]
+INFO: [Synth 8-6157] synthesizing module 'axi_led_controller_slave_lite_v1_0_S00_AXI' [/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.gen/sources_1/bd/design_1/ipshared/68cd/hdl/axi_led_controller_slave_lite_v1_0_S00_AXI.v:4]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.gen/sources_1/bd/design_1/ipshared/68cd/hdl/axi_led_controller_slave_lite_v1_0_S00_AXI.v:143]
+INFO: [Synth 8-226] default block is never used [/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.gen/sources_1/bd/design_1/ipshared/68cd/hdl/axi_led_controller_slave_lite_v1_0_S00_AXI.v:217]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.gen/sources_1/bd/design_1/ipshared/68cd/hdl/axi_led_controller_slave_lite_v1_0_S00_AXI.v:270]
+INFO: [Synth 8-6155] done synthesizing module 'axi_led_controller_slave_lite_v1_0_S00_AXI' (0#1) [/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.gen/sources_1/bd/design_1/ipshared/68cd/hdl/axi_led_controller_slave_lite_v1_0_S00_AXI.v:4]
+WARNING: [Synth 8-7071] port 'leds' of module 'axi_led_controller_slave_lite_v1_0_S00_AXI' is unconnected for instance 'axi_led_controller_slave_lite_v1_0_S00_AXI_inst' [/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.gen/sources_1/bd/design_1/ipshared/68cd/hdl/axi_led_controller.v:52]
+WARNING: [Synth 8-7023] instance 'axi_led_controller_slave_lite_v1_0_S00_AXI_inst' of module 'axi_led_controller_slave_lite_v1_0_S00_AXI' has 22 connections declared, but only 21 given [/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.gen/sources_1/bd/design_1/ipshared/68cd/hdl/axi_led_controller.v:52]
+INFO: [Synth 8-6155] done synthesizing module 'axi_led_controller' (0#1) [/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.gen/sources_1/bd/design_1/ipshared/68cd/hdl/axi_led_controller.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_led_controller_0_0' (0#1) [/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.gen/sources_1/bd/design_1/ip/design_1_axi_led_controller_0_0/synth/design_1_axi_led_controller_0_0.v:53]
+WARNING: [Synth 8-3848] Net leds in module/entity axi_led_controller does not have driver. [/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.gen/sources_1/bd/design_1/ipshared/68cd/hdl/axi_led_controller.v:19]
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[2] in module axi_led_controller_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[1] in module axi_led_controller_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_AWPROT[0] in module axi_led_controller_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[2] in module axi_led_controller_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[1] in module axi_led_controller_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXI_ARPROT[0] in module axi_led_controller_slave_lite_v1_0_S00_AXI is either unconnected or has no load
+INFO: [Synth 8-7129] Port leds[3] in module axi_led_controller is either unconnected or has no load
+INFO: [Synth 8-7129] Port leds[2] in module axi_led_controller is either unconnected or has no load
+INFO: [Synth 8-7129] Port leds[1] in module axi_led_controller is either unconnected or has no load
+INFO: [Synth 8-7129] Port leds[0] in module axi_led_controller is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2360.820 ; gain = 576.094 ; free physical = 229 ; free virtual = 9979
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2375.664 ; gain = 590.938 ; free physical = 215 ; free virtual = 9966
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2375.664 ; gain = 590.938 ; free physical = 215 ; free virtual = 9966
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2375.664 ; gain = 0.000 ; free physical = 215 ; free virtual = 9967
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2491.402 ; gain = 0.000 ; free physical = 169 ; free virtual = 9840
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2491.438 ; gain = 0.000 ; free physical = 220 ; free virtual = 9837
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2491.438 ; gain = 706.711 ; free physical = 215 ; free virtual = 9686
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2499.406 ; gain = 714.680 ; free physical = 215 ; free virtual = 9686
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2499.406 ; gain = 714.680 ; free physical = 215 ; free virtual = 9686
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_write_reg' in module 'axi_led_controller_slave_lite_v1_0_S00_AXI'
+INFO: [Synth 8-802] inferred FSM for state register 'state_read_reg' in module 'axi_led_controller_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    Idle |                               00 |                               00
+                   Waddr |                               01 |                               10
+                   Wdata |                               10 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_write_reg' using encoding 'sequential' in module 'axi_led_controller_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    Idle |                               00 |                               00
+                   Raddr |                               01 |                               10
+                   Rdata |                               10 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_read_reg' using encoding 'sequential' in module 'axi_led_controller_slave_lite_v1_0_S00_AXI'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2499.406 ; gain = 714.680 ; free physical = 206 ; free virtual = 9681
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 4     
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 5     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 4     
+	   4 Input   32 Bit        Muxes := 5     
+	   3 Input    2 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 6     
+	   2 Input    1 Bit        Muxes := 2     
+	   3 Input    1 Bit        Muxes := 13    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7129] Port leds[3] in module design_1_axi_led_controller_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port leds[2] in module design_1_axi_led_controller_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port leds[1] in module design_1_axi_led_controller_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port leds[0] in module design_1_axi_led_controller_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s00_axi_awprot[2] in module design_1_axi_led_controller_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s00_axi_awprot[1] in module design_1_axi_led_controller_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s00_axi_awprot[0] in module design_1_axi_led_controller_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s00_axi_arprot[2] in module design_1_axi_led_controller_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s00_axi_arprot[1] in module design_1_axi_led_controller_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s00_axi_arprot[0] in module design_1_axi_led_controller_0_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2499.406 ; gain = 714.680 ; free physical = 189 ; free virtual = 9667
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2499.406 ; gain = 714.680 ; free physical = 189 ; free virtual = 9667
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2499.406 ; gain = 714.680 ; free physical = 189 ; free virtual = 9667
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2581.219 ; gain = 796.492 ; free physical = 180 ; free virtual = 9458
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2581.219 ; gain = 796.492 ; free physical = 180 ; free virtual = 9458
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2581.219 ; gain = 796.492 ; free physical = 179 ; free virtual = 9458
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2581.219 ; gain = 796.492 ; free physical = 179 ; free virtual = 9458
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2581.219 ; gain = 796.492 ; free physical = 179 ; free virtual = 9458
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2581.219 ; gain = 796.492 ; free physical = 179 ; free virtual = 9458
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT1 |     1|
+|2     |LUT2 |     2|
+|3     |LUT3 |     2|
+|4     |LUT5 |     3|
+|5     |LUT6 |    57|
+|6     |FDRE |   141|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2581.219 ; gain = 796.492 ; free physical = 179 ; free virtual = 9458
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2581.219 ; gain = 680.719 ; free physical = 179 ; free virtual = 9458
+Synthesis Optimization Complete : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2581.227 ; gain = 796.492 ; free physical = 179 ; free virtual = 9458
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2596.062 ; gain = 0.000 ; free physical = 183 ; free virtual = 9443
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2744.715 ; gain = 0.000 ; free physical = 181 ; free virtual = 9375
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 83108da6
+INFO: [Common 17-83] Releasing license: Synthesis
+49 Infos, 3 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:15 ; elapsed = 00:00:13 . Memory (MB): peak = 2744.750 ; gain = 1056.320 ; free physical = 265 ; free virtual = 9355
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1613.098; main = 1613.098; forked = 205.254
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3503.789; main = 2744.719; forked = 996.379
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2768.727 ; gain = 0.000 ; free physical = 271 ; free virtual = 9355
+INFO: [Common 17-1381] The checkpoint '/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.runs/design_1_axi_led_controller_0_0_synth_1/design_1_axi_led_controller_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_1_axi_led_controller_0_0, cache-ID = 53189246fd9dcb37
+INFO: [Coretcl 2-1174] Renamed 2 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2768.727 ; gain = 0.000 ; free physical = 261 ; free virtual = 9169
+INFO: [Common 17-1381] The checkpoint '/home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.runs/design_1_axi_led_controller_0_0_synth_1/design_1_axi_led_controller_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_axi_led_controller_0_0_utilization_synth.rpt -pb design_1_axi_led_controller_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 20 04:07:29 2026...

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Dec 20 04:07:10 2026
+# Process ID         : 38005
+# Current directory  : /home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.runs/design_1_processing_system7_0_0_synth_1
+# Command line       : vivado -log design_1_processing_system7_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_processing_system7_0_0.tcl
+# Log file           : /home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.runs/design_1_processing_system7_0_0_synth_1/design_1_processing_system7_0_0.vds
+# Journal file       : /home/phamst/AXI_IP-controls-LEDs/AXI_IP-controls-LEDs.runs/design_1_processing_system7_0_0_synth_1/vivado.jou
+# Running On         : tuxedo
+# Platform           : Tuxedo
+# Operating System   : TUXEDO OS
+# Processor Detail   : AMD Ryzen AI 7 350 w/ Radeon 860M
+# CPU Frequency      : 4907.166 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 15827 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 24417 MB
+# Available Virtual  : 15371 MB
+#-----------------------------------------------------------
+source design_1_processing_system7_0_0.tcl -notrace
